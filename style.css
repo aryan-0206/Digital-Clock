@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #000;
+}
+
+#time {
+  display: flex;
+  gap: 40px;
+  color: #fff;
+}
+
+#datebar {
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  font-weight: 700;
+  padding: 20px 0 10px;
+  letter-spacing: 0.5px;
+}
+
+.circle {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle svg {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  transform: rotate(270deg);
+}
+
+.circle svg circle {
+  width: 100%;
+  height: 100%;
+  fill: transparent;
+  stroke: #191919;
+  stroke-width: 4;
+  transform: translate(5px, 5px);
+}
+
+.circle svg circle:nth-child(2) {
+  stroke: var(--clr);
+  stroke-dasharray: 440; /* Circumference 2 * PI * r */
+  stroke-dashoffset: 440;
+  transition: stroke-dashoffset 0.5s linear;
+}
+
+.circle div {
+  position: absolute;
+  text-align: center;
+  font-weight: 500;
+  font-size: 1.5em;
+  pointer-events: none;
+}
+
+.circle .label {
+  position: absolute;
+  transform: translateY(30px);
+  font-size: 0.5em;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* The Glowing Dot */
+.dots {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+}
+
+.dots::before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  width: 15px;
+  height: 15px;
+  background: var(--clr);
+  border-radius: 50%;
+  box-shadow: 0 0 20px var(--clr);
+}
+
+.ap {
+  position: relative;
+  font-size: 1.2em;
+  transform: translateY(-20px);
+}
