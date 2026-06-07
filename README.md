@@ -1,4 +1,4 @@
-###Digital Clock
+### Digital Clock
 
 A sleek and modern digital clock web application featuring animated circular progress bars for hours, minutes, and seconds, plus a rotating date display.
 <br>
