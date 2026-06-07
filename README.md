@@ -1,52 +1,64 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-</head>
-<body>
-  <h1>Digital Clock</h1>
-  <p>
-    A sleek and modern digital clock web application featuring animated circular progress bars for hours, minutes, and seconds,<br>
-    along with a rotating date display.
-  </p>
+Digital Clock
 
-  <h2>✨ Features</h2>
-  <p>
-    - <strong>Real-time Updates</strong>: Displays current time with second-by-second updates<br>
-    - <strong>12-Hour Format</strong>: Shows time in 12-hour format with AM/PM indicator<br>
-    - <strong>Circular Progress Bars</strong>: Animated SVG circles representing progress for hours, minutes, and seconds<br>
-    - <strong>Rotating Dots</strong>: Glowing dots that rotate smoothly around each circle<br>
-    - <strong>Date Display</strong>: Shows the current date and day of the week at the top<br>
-    - <strong>Responsive Design</strong>: Clean, centered layout that works on various screen sizes<br>
-    - <strong>Modern Styling</strong>: Uses modern fonts with a dark theme and glowing effects
-  </p>
+A sleek and modern digital clock web application featuring animated circular progress bars for hours, minutes, and seconds, plus a rotating date display.
 
-  <h2>🛠️ Technologies Used</h2>
-  <p>
-    - HTML5<br>
-    - CSS3<br>
-    - JavaScript (ES6)<br>
-    - SVG
-  </p>
+## Overview
 
-  <h2>🚀 How to Use</h2>
-  <p>
-    1. Clone or download this repository<br>
-    2. Open <code>index.html</code> in any modern web browser<br>
-    3. The clock will automatically start displaying the current time
-  </p>
+- **Static site**: Pure HTML/CSS/JS, no backend required.
+- **Render-ready**: Includes a `render.yaml` blueprint for deploying as a Static Site on Render.
 
-  <h2>📁 Project Structure</h2>
-  <pre><code>digital-clock/
-├── index.html
-├── style.css
-└── script.js
-</code></pre>
+## Files
 
-  <h2>👤 Author</h2>
-  <p>
-    Created by Aryan<br>
-    Feel free to fork, modify, and use this project for your own purposes!
-  </p>
-</body>
-</html>
+- `index.html` — main page
+- `style.css` — styles
+- `script.js` — clock logic
+
+## Quick Setup — Push to GitHub
+
+1. Create a new GitHub repository (name it `digital-clock` or your choice).
+2. From your project root, run:
+
+```bash
+git init
+git add .
+git commit -m "Initial commit: Digital Clock"
+git branch -M main
+git remote add origin https://github.com/<your-username>/<your-repo>.git
+git push -u origin main
+```
+
+Replace `<your-username>` and `<your-repo>` with your GitHub account and repo name.
+
+## Deploy to Render (Static Site)
+
+Option A — Quick (recommended):
+
+1. Go to https://dashboard.render.com and sign in.
+2. Click "New" → "Static Site".
+3. Connect your GitHub account and select the repository you pushed.
+4. For **Publish directory**, use `/` (project root). Leave build command blank.
+5. Create the site — Render will build and serve the static `index.html`.
+
+Option B — Blueprint (automated):
+
+If you keep `render.yaml` in the repo Render will auto-detect a blueprint when creating the service from the dashboard. The included `render.yaml` defines a static site named `digital-clock` and publishes from the repo root.
+
+## Local Testing
+
+You can preview locally by opening `index.html` in your browser, or run a simple static server (Python):
+
+```bash
+# Python 3
+python -m http.server 8000
+# then open http://localhost:8000
+```
+
+## Notes
+
+- If you need HTTPS environment variables or custom domain, configure these in the Render dashboard.
+- To redeploy after changes, just `git add`, `commit`, and `git push` to `main`.
+
+---
+
+If you want, I can push these changes for you (I will need a GitHub token and permission) or walk you through the dashboard steps.
+
